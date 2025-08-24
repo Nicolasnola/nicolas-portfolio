@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio de Nicolas Freitas</title>
+    <link rel="stylesheet" href="css/style.css"> <!-- Estilo principal -->
+</head>
+<body>
+
+<!-- ====== Cabeçalho com nome e navegação ====== -->
+
+    <header>
+        <div class="header-container">
+            <h1>Nicolas Freitas</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#formacao">Formação</a></li>
+                    <li><a href="#portfolio">Projetos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+     <!-- ====== Seção inicial (hero) ====== -->
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <p class="hero-intro">Olá, eu sou</p>
+                <h2 class="hero-title">Nicolas Freitas</h2>
+                <p class="hero-subtitle">Transformando ideias em soluções digitais com código limpo e design moderno.</p>
+                <div class="hero-botoes">
+                    <a href="#contato" class="btn btn-principal">Entre em contato</a>
+                    <a href="#portfolio" class="btn btn-secundario">Ver projetos</a>
+                </div>
+            </div>
+            <a href="#sobre" class="scroll-down-arrow">↓</a>
+        </section>
+    <!-- ====== Sobre mim ====== -->
+        <section id="sobre" class="animated-section">
+            <h2>Sobre Mim</h2>
+            <div class="sobre-container">
+                <div class="sobre-imagem">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </div>
+                <div class="sobre-conteudo">
+                    <h3>Desenvolvedor Fullstack</h3>
+                    <p>Olá! Sou um desenvolvedor fullstack apaixonado por criar soluções web inovadoras e funcionais. Com experiência em desenvolvimento frontend e backend, estou sempre buscando aprender novas tecnologias e aprimorar minhas habilidades.</p>
+                    <p>Além do desenvolvimento, tenho forte interesse em UX/UI design, garantindo que minhas aplicações não sejam apenas funcionais, mas também intuitivas e agradáveis de usar.</p>
+                    <div class="sobre-info">
+                        <p><strong>Nome:</strong> Nicolas Freitas</p>
+                        <p><strong>Email:</strong> nicolas.freitasdev@gmail.com</p>
+                        <p><strong>Localização:</strong> Volta Redonda-RJ, Brasil</p>
+                        <p><strong>Disponibilidade:</strong> Freelance / Contrato</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    <!-- ====== Formação e Habilidades ====== -->
+        <section id="formacao" class="animated-section">
+            <h2>Formação</h2>
+            <div class="formacao-habilidades-container">
+                <div class="habilidades-coluna">
+                    <div class="habilidades-grid">
+                        <div class="skill-card">HTML</div>
+                        <div class="skill-card">CSS</div>
+                        <div class="skill-card">JavaScript</div>
+                        <div class="skill-card">PHP</div>
+                        <div class="skill-card">Laravel</div>
+                        <div class="skill-card">MySQL</div>
+                    </div>
+                </div>
+                <div class="formacao-coluna">
+                    <div class="curso-info">
+                        <h3>Engenharia de Software</h3>
+                        <p><strong>Instituição:</strong> Uninter</p>
+                        <p><strong>Status:</strong> Em andamento </p>
+                    </div>
+                    <div class="idioma-info">
+                        <h3>Inglês</h3>
+                        <p><strong>Nível:</strong> Básico</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    <!-- ====== Portfólio de projetos ====== -->
+        <section id="portfolio" class="animated-section">
+            <h2>Meus Projetos</h2>
+            <div class="portfolio-grid">
+                <div class="card-projeto projeto-1">
+                    <div class="card-imagem">
+                        <span class="projeto-link">Ver Projeto</span>
+                    </div>
+                    <div class="card-conteudo">
+                        <h3><a href="https://github.com/Nicolasnola/laravel-filament-ecommerce" target="_blank">laravel-filament-ecommerce</a></h3>
+                        <p>Este é um projeto de e-commerce completo, construído para ser uma solução full-stack, com um foco inicial em um robusto painel de administração.</p>
+                    </div>
+                </div>
+                <div class="card-projeto projeto-2">
+                    <div class="card-imagem">
+                        <span class="projeto-link">Ver Projeto</span>
+                    </div>
+                    <div class="card-conteudo">
+                        <h3><a href="https://github.com/Nicolasnola/laravelCrud-project" target="_blank">laravelCrud-project</a></h3>
+                        <p>Site de cadastro e busca de eventos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+     <!-- ====== Formulário de contato ====== -->
+        <section id="contato" class="animated-section">
+            <h2>Contato</h2>
+            <form>
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome completo">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="seu.email@exemplo.com">
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" rows="5" placeholder="Deixe sua mensagem aqui..."></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+    <!-- ====== Rodapé ====== -->
+    <footer>
+        <p>&copy; 2025 - Nicolas Freitas. Todos os direitos reservados.</p>
+    </footer>
+    <!-- Script JS -->
+    <script src="script.js" defer></script>
+</body>
+</html>

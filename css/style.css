@@ -1,0 +1,474 @@
+/* --- Configurações Globais e Variáveis de Cor --- */
+:root {
+    --cor-fundo: #FFFFFF;
+    --cor-texto: #4F4F4F;
+    --cor-titulos: #333333;
+    --cor-borda-suave: #F2F2F2;
+    --gradiente-principal: linear-gradient(90deg, #3B82F6, #8B5CF6);
+}
+
+/* --- Estilos Gerais --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.6;
+}
+
+/* --- Header --- */
+header {
+    background-color: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    border-bottom: 1px solid var(--cor-borda-suave);
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    background: var(--gradiente-principal);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 0 0 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--cor-titulos);
+    font-weight: 500;
+    transition: color 0.5s ease;
+}
+
+nav ul li a:hover {
+    background: var(--gradiente-principal);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+/* --- Conteúdo Principal e Estrutura das Seções --- */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+section {
+    padding: 80px 0;
+    scroll-margin-top: 100px;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: var(--cor-titulos);
+    margin: 0 auto 50px auto;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+section h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: var(--gradiente-principal);
+    border-radius: 2px;
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero-intro {
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+.hero-title {
+    font-size: 4.5rem;
+    font-weight: 700;
+    margin: 10px 0;
+    background: var(--gradiente-principal);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    color: var(--cor-texto);
+    margin-bottom: 30px;
+}
+
+.hero-botoes {
+    margin-bottom: 30px;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 50px;
+    font-weight: 600;
+    margin: 0 10px;
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+    display: inline-block;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.btn-principal {
+    background: var(--gradiente-principal);
+    color: white;
+}
+
+.btn-secundario {
+    border: 2px solid #E0E0E0;
+    color: var(--cor-titulos);
+}
+
+.hero-sociais a {
+    color: var(--cor-texto);
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 600;
+}
+
+.scroll-down-arrow {
+    position: absolute;
+    bottom: 30px;
+    font-size: 2rem;
+    color: var(--cor-texto);
+    text-decoration: none;
+}
+
+/* --- Seção "Sobre Mim" --- */
+.sobre-container {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    margin-top: 40px;
+}
+
+.sobre-imagem {
+    flex-basis: 35%;
+    max-width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    background-color: #f8f9fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sobre-imagem svg {
+    width: 50%;
+    height: 50%;
+    color: #aab8c2;
+}
+
+.sobre-conteudo {
+    flex-basis: 65%;
+}
+
+.sobre-conteudo h3 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: var(--cor-titulos);
+}
+
+.sobre-conteudo p {
+    margin: 15px 0;
+    font-size: 1.1rem;
+}
+
+.sobre-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.sobre-info p {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.sobre-info p strong {
+    color: var(--cor-titulos);
+}
+
+.btn-cv {
+    background: linear-gradient(90deg, #3B82F6, #4ADE80);
+    color: white;
+}
+
+/* --- Seção ÚNICA de Formação e Habilidades --- */
+#formacao, #contato {
+    background-color: #f8f9fa;
+}
+
+.formacao-habilidades-container {
+    display: flex;
+    gap: 50px;
+    position: relative;
+    padding: 20px 0;
+    align-items: center;
+}
+
+.formacao-habilidades-container::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 0;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 100%;
+    background: var(--gradiente-principal);
+}
+
+.habilidades-coluna, .formacao-coluna {
+    flex: 1;
+}
+
+.habilidades-coluna {
+    padding-right: 25px;
+    display: flex;
+    justify-content: center;
+}
+
+.habilidades-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 300px;
+    width: 100%;
+}
+
+.skill-card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--cor-borda-suave);
+    font-weight: 500;
+    color: var(--cor-texto);
+    text-align: center;
+    transition: transform 0.5s ease, box-shadow 0.5s ease, background 0.5s ease, color 0.5s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    background: var(--gradiente-principal);
+    color: #ffffff;
+}
+
+.formacao-coluna {
+    padding-left: 25px;
+    text-align: left;
+}
+
+.curso-info, .idioma-info {
+    margin-bottom: 30px;
+}
+
+.formacao-coluna h3 {
+    font-size: 1.5rem;
+    color: var(--cor-titulos);
+    margin-bottom: 10px;
+}
+
+.formacao-coluna p {
+    font-size: 1.1rem;
+    color: var(--cor-texto);
+}
+
+/* --- Seção Portfólio --- */
+#portfolio .portfolio-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.card-projeto {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.07);
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--cor-borda-suave);
+}
+
+.card-projeto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+
+.card-imagem {
+    height: 180px;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.projeto-1 .card-imagem {
+    background: linear-gradient(135deg, #6e48ff, #9469ff);
+}
+
+.projeto-2 .card-imagem {
+    background: linear-gradient(135deg, #2EC4B6, #0096C7);
+}
+
+.projeto-link {
+    color: white;
+    font-weight: 600;
+    padding: 12px 28px;
+    border-radius: 50px;
+    border: 2px solid white;
+    background-color: rgba(255, 255, 255, 0.15);
+    transition: background-color 0.5s ease;
+}
+
+.card-conteudo {
+    background-color: #fff;
+    padding: 30px;
+    flex-grow: 1;
+}
+
+.card-conteudo h3 {
+    color: var(--cor-titulos);
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.card-conteudo h3 a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.card-conteudo h3 a::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+}
+
+/* --- Formulário de Contato --- */
+form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid var(--cor-borda-suave);
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+form button {
+    background: var(--gradiente-principal);
+    color: white;
+    font-weight: 600;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+form button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Rodapé --- */
+footer {
+    text-align: center;
+    padding: 40px;
+    margin-top: 40px;
+    border-top: 1px solid var(--cor-borda-suave);
+}
+
+/* --- ESTILOS PARA JAVASCRIPT --- */
+
+/* Estilo para o link ativo no menu de navegação */
+nav ul li a.active {
+    background: var(--gradiente-principal);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    font-weight: 700;
+}
+
+/* Animação de surgimento ao rolar a página */
+.animated-section {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.animated-section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
